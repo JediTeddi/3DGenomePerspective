@@ -1,6 +1,6 @@
 # Pachano et al. 2021 — Orphan CpG islands make distal enhancers responsive and set which promoter answers
 
-**Citation.** Pachano T, Sánchez-Gaya V, Ealo T, et al. (Rada-Iglesias A). "Orphan CpG islands amplify poised enhancer regulatory activity and determine target gene responsiveness." *Nature Genetics* 53 (2021), 1036–1049. [DOI](https://doi.org/10.1038/s41588-021-00888-x) · PMID 34183853 · PMC7611182
+**Citation.** Pachano T, Sánchez-Gaya V, Ealo T, et al. (Rada-Iglesias A). "Orphan CpG islands amplify poised enhancer regulatory activity and determine target gene responsiveness." *Nature Genetics* 53 (2021), 1036–1049. [DOI](https://doi.org/10.1038/s41588-021-00888-x) · [PubMed 34183853](https://pubmed.ncbi.nlm.nih.gov/34183853/) · PMC7611182
 **Read.** Full text and complete figure legends via PubMed Central. Figure images were not retrievable.
 
 ## System

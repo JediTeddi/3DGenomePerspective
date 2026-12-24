@@ -1,6 +1,6 @@
 # Ing-Simmons et al. 2021 — Chromatin conformation is independent of dorsoventral gene expression
 
-**Citation.** Ing-Simmons E, Vaid R, Bing XY, Levine M, Mannervik M, Vaquerizas JM. "Independence of chromatin conformation and gene regulation during Drosophila dorsoventral patterning." *Nature Genetics* 53 (2021), 487–499. [DOI](https://doi.org/10.1038/s41588-021-00799-x) · PMC8035076
+**Citation.** Ing-Simmons E, Vaid R, Bing XY, Levine M, Mannervik M, Vaquerizas JM. "Independence of chromatin conformation and gene regulation during Drosophila dorsoventral patterning." *Nature Genetics* 53 (2021), 487–499. [DOI](https://doi.org/10.1038/s41588-021-00799-x) · [PubMed 33795866](https://pubmed.ncbi.nlm.nih.gov/33795866/) · PMC8035076
 **Read.** Full text and complete figure legends via PubMed Central. Figure images were not retrievable.
 
 ## System

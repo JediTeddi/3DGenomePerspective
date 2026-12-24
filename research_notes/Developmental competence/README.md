@@ -28,12 +28,37 @@ complete figure legends, which carry the panel-level numbers. Each file says so 
 
 ## Still to read in full — do not cite from the abstract
 
-- **Cruz-Molina et al. 2017**, *Cell Stem Cell* 20, 689–705. [DOI](https://doi.org/10.1016/j.stem.2017.02.004).
-  No PMC full text. This is the primary poised-enhancer paper and the perspective leans on it, so it
-  needs a full-text read from another route before any specific number is quoted.
-- **Nocente et al. 2026**, *Cell Reports*. [DOI](https://doi.org/10.1016/j.celrep.2026.117402).
-  No PMC full text. Already cited in the Introduction (footnote 6) — the citation stands, but no
-  claim should be built on it until the full text is read.
+Full text was unavailable through PubMed Central for these. They are **not** summarized here rather
+than being summarized from their abstracts. Each is listed with its DOI number and a PubMed link so
+the record can be reached directly.
 
-Full text for both was unavailable through PubMed Central; they are not summarized here rather than
-being summarized from their abstracts.
+**Cruz-Molina et al. 2017.** "PRC2 facilitates the regulatory topology required for poised enhancer
+function during pluripotent stem cell differentiation." *Cell Stem Cell* 20 (2017), 689–705.e9.
+DOI: `10.1016/j.stem.2017.02.004` — [DOI](https://doi.org/10.1016/j.stem.2017.02.004) ·
+[PubMed 28285903](https://pubmed.ncbi.nlm.nih.gov/28285903/). No PMCID.
+The primary poised-enhancer paper, and the one the perspective leans on hardest: CRISPR deletions
+show poised enhancers are necessary for inducing anterior neural regulators, and 4C-seq shows the
+contacts are already present in ESCs in a PRC2-dependent manner. Needs a full-text read from another
+route before any specific number is quoted.
+
+**Nocente et al. 2026.** "Poising and connectivity of emergent human developmental enhancers in the
+transition from naive to primed pluripotency." *Cell Reports* 45 (2026), 117402.
+DOI: `10.1016/j.celrep.2026.117402` — [DOI](https://doi.org/10.1016/j.celrep.2026.117402) ·
+[PubMed 42250221](https://pubmed.ncbi.nlm.nih.gov/42250221/). No PMCID.
+Already cited in the Introduction (footnote 6). The human naive-to-primed counterpart of the
+poised-enhancer work, with PE-targeted Capture Hi-C and PROTAC degradation of PRC2. The citation
+stands, but no claim should be built on it until the full text is read.
+
+**Lee et al. 2026.** "Postmitotic transcription and 3D regulation show locus-specific and
+differentiation-specific sensitivity to cohesin depletion." *Nature Genetics* 58 (2026), 892–902.
+DOI: `10.1038/s41588-026-02556-4` — [DOI](https://doi.org/10.1038/s41588-026-02556-4) ·
+[PubMed 41974992](https://pubmed.ncbi.nlm.nih.gov/41974992/). No PMCID.
+Already cited in the Introduction (footnote 11). Directly relevant to the competence argument — it
+reports which genes are cohesin-sensitive during mitotic exit and differentiation — but only the
+abstract has been read.
+
+## Convention for unretrievable references
+
+Where full text cannot be retrieved, the reference is recorded with its **DOI number plus a PubMed
+link to the publication**, so it can be followed up directly rather than silently dropped or cited
+from an abstract.

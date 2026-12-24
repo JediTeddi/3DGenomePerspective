@@ -1,6 +1,6 @@
 # Ni et al. 2025 (preprint) — NIPBL-mediated folding translates enhancer priming into activation
 
-**Citation.** Ni Z, Ma X, Do SC, Cheng L, Glenn RA, Vierbuchen T, Pertsinidis A. "NIPBL-mediated 3D genome folding translates enhancer priming into gene activation and safeguards lineage fidelity during embryonic transitions." *bioRxiv* (2025). [DOI](https://doi.org/10.64898/2025.12.30.686824) · PMID 41509465 · PMC12776323
+**Citation.** Ni Z, Ma X, Do SC, Cheng L, Glenn RA, Vierbuchen T, Pertsinidis A. "NIPBL-mediated 3D genome folding translates enhancer priming into gene activation and safeguards lineage fidelity during embryonic transitions." *bioRxiv* (2025). [DOI](https://doi.org/10.64898/2025.12.30.686824) · [PubMed 41509465](https://pubmed.ncbi.nlm.nih.gov/41509465/) · PMC12776323
 **Status.** ⚠️ **Preprint — not peer reviewed.** Cite as such.
 **Read.** Full text and complete figure legends via PubMed Central. Figure images were not retrievable.
 

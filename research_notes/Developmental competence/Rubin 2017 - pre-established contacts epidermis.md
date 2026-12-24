@@ -1,6 +1,6 @@
 # Rubin et al. 2017 — Pre-established and gained enhancer–promoter contacts in terminal differentiation
 
-**Citation.** Rubin AJ, Barajas BC, Furlan-Magaril M, et al. "Lineage-specific dynamic and pre-established enhancer–promoter contacts cooperate in terminal differentiation." *Nature Genetics* 49 (2017), 1522–1528. [DOI](https://doi.org/10.1038/ng.3935) · PMC5715812
+**Citation.** Rubin AJ, Barajas BC, Furlan-Magaril M, et al. "Lineage-specific dynamic and pre-established enhancer–promoter contacts cooperate in terminal differentiation." *Nature Genetics* 49 (2017), 1522–1528. [DOI](https://doi.org/10.1038/ng.3935) · [PubMed 28805829](https://pubmed.ncbi.nlm.nih.gov/28805829/) · PMC5715812
 **Read.** Full text and complete figure legends via PubMed Central. Figure images were not retrievable.
 
 ## System

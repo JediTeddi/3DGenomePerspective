@@ -1,6 +1,6 @@
 # Wang et al. 2015 — Epigenetic priming of enhancers predicts developmental competence
 
-**Citation.** Wang A, Yue F, Li Y, et al. "Epigenetic priming of enhancers predicts developmental competence of hESC-derived endodermal lineage intermediates." *Cell Stem Cell* 16 (2015), 386–399. [DOI](https://doi.org/10.1016/j.stem.2015.02.013) · PMC4478079
+**Citation.** Wang A, Yue F, Li Y, et al. "Epigenetic priming of enhancers predicts developmental competence of hESC-derived endodermal lineage intermediates." *Cell Stem Cell* 16 (2015), 386–399. [DOI](https://doi.org/10.1016/j.stem.2015.02.013) · [PubMed 25842977](https://pubmed.ncbi.nlm.nih.gov/25842977/) · PMC4478079
 **Read.** Full text and complete figure legends via PubMed Central. Figure images were not retrievable.
 
 ## System

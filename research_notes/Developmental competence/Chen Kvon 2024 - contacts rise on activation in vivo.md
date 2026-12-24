@@ -1,6 +1,6 @@
 # Chen et al. 2024 — E–P interactions increase when developmental enhancers activate in vivo
 
-**Citation.** Chen Z, Snetkova V, Bower G, et al. (Kvon EZ). "Increased enhancer–promoter interactions during developmental enhancer activation in mammals." *Nature Genetics* 56 (2024), 675–685. [DOI](https://doi.org/10.1038/s41588-024-01681-2) · PMC11203181
+**Citation.** Chen Z, Snetkova V, Bower G, et al. (Kvon EZ). "Increased enhancer–promoter interactions during developmental enhancer activation in mammals." *Nature Genetics* 56 (2024), 675–685. [DOI](https://doi.org/10.1038/s41588-024-01681-2) · [PubMed 38509385](https://pubmed.ncbi.nlm.nih.gov/38509385/) · PMC11203181
 **Read.** Full text and complete figure legends via PubMed Central. Figure images were not retrievable.
 
 ## System

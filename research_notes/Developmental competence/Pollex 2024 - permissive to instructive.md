@@ -1,6 +1,6 @@
 # Pollex et al. 2024 — E–P interactions become instructive only at terminal differentiation
 
-**Citation.** Pollex T, Rabinowitz A, Gambetta MC, et al. "Enhancer–promoter interactions become more instructive in the transition from cell-fate specification to tissue differentiation." *Nature Genetics* 56 (2024), 686–696. [DOI](https://doi.org/10.1038/s41588-024-01678-x) · PMC11018526
+**Citation.** Pollex T, Rabinowitz A, Gambetta MC, et al. "Enhancer–promoter interactions become more instructive in the transition from cell-fate specification to tissue differentiation." *Nature Genetics* 56 (2024), 686–696. [DOI](https://doi.org/10.1038/s41588-024-01678-x) · [PubMed 38467791](https://pubmed.ncbi.nlm.nih.gov/38467791/) · PMC11018526
 **Read.** Full text, complete figure legends, **and the Figure 2 image itself** (the only figure image retrievable before PMC began serving a bot check).
 
 ## System

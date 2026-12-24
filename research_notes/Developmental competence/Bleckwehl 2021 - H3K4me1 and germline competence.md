@@ -1,6 +1,6 @@
 # Bleckwehl et al. 2021 — H3K4me1 persistence at incompletely decommissioned enhancers safeguards germline competence
 
-**Citation.** Bleckwehl T, Crispatzu G, Schaaf K, et al. (Rada-Iglesias A). "Enhancer-associated H3K4 methylation safeguards in vitro germline competence." *Nature Communications* 12 (2021), 5771. [DOI](https://doi.org/10.1038/s41467-021-26065-6) · PMID 34599190 · PMC8486853
+**Citation.** Bleckwehl T, Crispatzu G, Schaaf K, et al. (Rada-Iglesias A). "Enhancer-associated H3K4 methylation safeguards in vitro germline competence." *Nature Communications* 12 (2021), 5771. [DOI](https://doi.org/10.1038/s41467-021-26065-6) · [PubMed 34599190](https://pubmed.ncbi.nlm.nih.gov/34599190/) · PMC8486853
 **Read.** Full text and complete figure legends via PubMed Central. Figure images were not retrievable.
 
 ## System

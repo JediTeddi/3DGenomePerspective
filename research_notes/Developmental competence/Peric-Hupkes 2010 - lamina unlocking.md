@@ -1,6 +1,6 @@
 # Peric-Hupkes et al. 2010 — Genes that leave the lamina are unlocked for later activation
 
-**Citation.** Peric-Hupkes D, Meuleman W, Pagie L, et al. "Molecular maps of the reorganization of genome–nuclear lamina interactions during differentiation." *Molecular Cell* 38 (2010), 603–613. [DOI](https://doi.org/10.1016/j.molcel.2010.03.016) · PMC5975946
+**Citation.** Peric-Hupkes D, Meuleman W, Pagie L, et al. "Molecular maps of the reorganization of genome–nuclear lamina interactions during differentiation." *Molecular Cell* 38 (2010), 603–613. [DOI](https://doi.org/10.1016/j.molcel.2010.03.016) · [PubMed 20513434](https://pubmed.ncbi.nlm.nih.gov/20513434/) · PMC5975946
 **Read.** Full text and complete figure legends via PubMed Central. Figure images were not retrievable.
 
 ## System
