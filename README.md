@@ -4,6 +4,8 @@ How does a promoter switch enhancers as a cell changes state? This perspective e
 
 ## Drafts and reading guides
 
+**Current manuscript:** [3D genome organization during pluripotency transitions](reports/3D%20genome%20and%20pluripotency%20-%20Draft.docx) — the introduction and the competence section as one document, 43 footnotes, [BibTeX](reports/3D%20genome%20and%20pluripotency%20-%20Draft.bib). The two rows below are the parts it was assembled from.
+
 | Topic | Draft | References |
 | --- | --- | --- |
 | 3D genome organization and pluripotency | [Introduction (Word)](reports/3D%20genome%20and%20pluripotency%20-%20Introduction.docx) | [BibTeX](reports/3D%20genome%20and%20pluripotency%20-%20Introduction.bib) |
