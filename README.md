@@ -18,4 +18,5 @@ Download the [interactive contact map](reports/chromatin-resolution.html) using 
 ## Research notes
 
 - **Cleavage-stage development** — [Human and comparative evidence](research_notes/Cleavage%20stage%203D%20genomics/human.md), [mouse chromosome contacts and imaging](research_notes/Cleavage%20stage%203D%20genomics/mouse.md), [recent mouse studies](research_notes/Cleavage%20stage%203D%20genomics/recent.md)
+- **Developmental competence** — [What the 4D Nucleome project contributes](research_notes/3D%20genome%20and%20developmental%20competence/4dn_project.md), [nuclear position and competence windows](research_notes/3D%20genome%20and%20developmental%20competence/nuclear_position.md), [enhancer contacts](research_notes/3D%20genome%20and%20developmental%20competence/enhancer_contacts.md)
 - **Gene-poor and repeat-rich regions** — [Nuclear positioning](research_notes/Satellites%20and%20gene%20deserts/architecture.md), [gene deserts](research_notes/Satellites%20and%20gene%20deserts/deserts.md), [satellites and chromocenters](research_notes/Satellites%20and%20gene%20deserts/satellites.md)
