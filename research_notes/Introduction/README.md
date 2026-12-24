@@ -31,13 +31,16 @@ and their behaviour during differentiation are untested. The sentence now names 
 
 Footnotes 4, 9 and 10 gained figure pointers.
 
-## Worth adding, not yet used
+## Added since
 
-Hsieh's second result is a mechanism the review does not currently mention: cohesin depletion
-slowed YY1's search for its binding sites from **28 s to 61 s** without changing residence time, and
-cut the bound fraction of SOX2 and KLF4 by ~20%. That would explain why the same perturbation can
-leave existing contacts intact and still block the building of new ones — reconciling Hsieh and Goel
-with Lee and the NIPBL preprint rather than leaving them opposed.
+Hsieh's second result now closes paragraph 8: cohesin depletion, though not CTCF depletion, slowed
+YY1's search for a binding site from **28 s to 61 s** without changing residence time, and cut the
+bound fractions of SOX2 and KLF4 by ~20%. It is cited to footnote 10 a second time. This is what
+reconciles the two halves of the paragraph — a slower target search costs nothing where factors are
+already in position and is expensive where a new program must be assembled — so Hsieh and Goel sit
+with Lee and the NIPBL preprint rather than against them.
+
+## Worth adding, not yet used
 
 Ji's 125 naive-specific against 28 primed-specific CTCF–CTCF loops, none containing a known
 pluripotency gene, is a stronger form of the claim in paragraph 4 than the two-gene example.
