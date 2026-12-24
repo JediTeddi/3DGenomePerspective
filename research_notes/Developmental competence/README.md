@@ -36,10 +36,27 @@ the record can be reached directly.
 function during pluripotent stem cell differentiation." *Cell Stem Cell* 20 (2017), 689–705.e9.
 DOI: `10.1016/j.stem.2017.02.004` — [DOI](https://doi.org/10.1016/j.stem.2017.02.004) ·
 [PubMed 28285903](https://pubmed.ncbi.nlm.nih.gov/28285903/). No PMCID.
+Also deposited as a metadata-only record at DIGITAL.CSIC,
+[hdl.handle.net/10261/174515](https://digital.csic.es/handle/10261/174515).
 The primary poised-enhancer paper, and the one the perspective leans on hardest: CRISPR deletions
 show poised enhancers are necessary for inducing anterior neural regulators, and 4C-seq shows the
-contacts are already present in ESCs in a PRC2-dependent manner. Needs a full-text read from another
-route before any specific number is quoted.
+contacts are already present in ESCs in a PRC2-dependent manner.
+
+**Access routes tried and ruled out** (checked 2026-12-24):
+- *PubMed Central* — no PMCID; the NCBI ID converter returns none, so there is no author manuscript.
+- *Europe PMC* — record found, but `isOpenAccess=N`, `inEPMC=N`, `hasPDF=N`, and the only full-text
+  URL is marked "Subscription required". The Annotations API reports text-mined terms from the
+  **title and abstract only**, confirming Europe PMC holds no body text.
+- *DIGITAL.CSIC* — the record exists but its sole bitstream is `accesoRestringido.pdf` (15 kB), the
+  repository's restricted-access placeholder, not the article. Expected: the work was done at CMMC
+  Cologne, before Rada-Iglesias moved to IBBTEC/CSIC.
+- *Preprint* — none. A Europe PMC title-and-author search returns no preprint record.
+- *Publisher (cell.com)* — returns a Cloudflare challenge to any non-JavaScript client. Not pursued
+  further: rendering past that interstitial would be working around an access control on a
+  subscription journal, whatever Cell Press's general twelve-month free-access policy says.
+
+This paper needs institutional access to Cell Press. Until then no specific number from it should be
+quoted; the perspective currently cites it only for claims its abstract states outright.
 
 **Nocente et al. 2026.** "Poising and connectivity of emergent human developmental enhancers in the
 transition from naive to primed pluripotency." *Cell Reports* 45 (2026), 117402.
