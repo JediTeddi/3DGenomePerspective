@@ -1,6 +1,6 @@
 # Chromosome folding and developmental competence: what the measurements can resolve
 
-**Word count (main body): 2,544. Figures: 1. Tables: 1.**
+**Word count (main body): 2,638. Figures: 1. Tables: 1.**
 
 **Keywords:** developmental competence, pluripotency, enhancer–promoter communication, chromosome conformation, loop extrusion, live-cell imaging, formative pluripotency, 4D nucleome
 
@@ -11,6 +11,8 @@ Developmental competence, the capacity of a cell to respond to an inductive sign
 ## 1 Introduction
 
 Over roughly two days after implantation, the mammalian epiblast acquires the capacity to form all three germ layers and the germ line. Transcription factor networks turn over, enhancer repertoires are largely replaced, and the genome refolds. The temptation to read the refolding as the instruction is strong, and the vocabulary of the field has followed it: structures are described as encoding, poising or priming the fates a cell may adopt.
+
+That refolding does not begin there. Chromosome architecture is assembled through the cleavage divisions that precede it (Figure 1). A/B compartments are barely detectable at the 2-cell stage, weak domains appear by the 4-cell stage, and domain strength rises through the 8-cell stage as cohesin occupancy increases, while compartment segregation remains weak into the blastocyst (Ke et al., 2017; Chen et al., 2019; Hou et al., 2025; Yu et al., 2025). By the time competence is at issue in the epiblast, the question is not whether the genome is folded but what the existing architecture does.
 
 Competence is not a structural property. It is a measured capacity, established by applying a signal and counting the cells that respond, and it is distinct from commitment, in that a competent cell has not chosen a fate but has acquired the ability to choose one. Wang et al. (2015) provide the clearest direct measurement. Human embryonic stem cells were taken to definitive endoderm and then to a gut tube stage, and signals for pancreas, lung and liver were applied at each step; gut tube cells responded and endoderm cells one step earlier did not. The molecular correlate was H3K4me1, which marks enhancers that are available but not yet active: 55% of the enhancers later active in liver carried the mark at the competent stage, before any of them drove transcription, and FOXA factors already occupied 34.8% of pancreas enhancers. No conformation data were collected. The account is complete without them, and any claim that folding encodes competence has to improve on it.
 
@@ -46,7 +48,7 @@ The consequence is visible in a disagreement about a single locus (Table 1). Ale
 
 Li et al. (2020) measured the same locus in the same cell type with a catalytically dead Cas9 probe spanning under a kilobase, at roughly 20 nm precision, measuring to the MS2-tagged transcription site itself, and found the control region frequently within 180 nm of it. Cheng et al. (2026), using arrays knocked in 2.7 to 5 kb from Micro-C-predicted contact points at 28 nm precision and sub-second sampling, found that enhancer and promoter approach to a median of 100 nm or less before a burst begins, remain close while RNA is produced, and separate as it ends, with a delay matching polymerase elongation time.
 
-Read as a series rather than a controversy, what changes is the measurement (Figure 1). The productive separation reported by the last study sits inside the lowest distance bin of the first, which runs from zero to 150 nm, so a difference confined to it cannot appear as a difference between bins; and the approach completes in under a minute, which a 20-second frame interval samples about four times. A second failure mode compounds the first. In fixed cells, *Nanog* transcription fell 8.5-fold across the naive-to-primed transition with no significant change in median promoter–enhancer distance for any of its four enhancers, yet alleles bearing a nascent transcript sat about 50 nm closer than those without (Stumberger et al., 2025). The association was present throughout; averaging over alleles removed it.
+Read as a series rather than a controversy, what changes is the measurement. The productive separation reported by the last study sits inside the lowest distance bin of the first, which runs from zero to 150 nm, so a difference confined to it cannot appear as a difference between bins; and the approach completes in under a minute, which a 20-second frame interval samples about four times. A second failure mode compounds the first. In fixed cells, *Nanog* transcription fell 8.5-fold across the naive-to-primed transition with no significant change in median promoter–enhancer distance for any of its four enhancers, yet alleles bearing a nascent transcript sat about 50 nm closer than those without (Stumberger et al., 2025). The association was present throughout; averaging over alleles removed it.
 
 ## 5 Proximity that is made rather than found
 
@@ -76,7 +78,7 @@ Until that is done, the defensible claim remains narrower than the field's vocab
 
 ![](reports/Figure1.png){width=6in}
 
-**FIGURE 1 |** Why population and low-frame-rate measurements could not detect the productive encounter. **(A)** Time spent bursting at *Sox2* across enhancer–promoter distance bins in live mouse embryonic stem cells. The value fell between 2 and 3% in all five bins with no trend, and four further tests were also negative (Alexander et al., 2019); the mean separation was 339 nm. The shaded zone marks the separation at which transcription actually initiates, ≤100 nm (Cheng et al., 2026). It lies wholly inside the first bin, so a difference confined to it cannot appear as a difference between bins. **(B)** The approach to that separation is abrupt and completes in a median of under one minute (Cheng et al., 2026). A 20-second frame interval samples such an approach about four times; sub-second sampling resolves it. Bin boundaries and frame intervals are as reported by the authors; the 2–3% band in (A) is drawn as the range they report, not as five separately reported values.
+**FIGURE 1 |** Chromosome folding is built during the cleavage divisions, so by the time competence is at issue the architecture already exists. **Top:** preimplantation stages, with the inner cell mass shaded in the blastocyst. **Middle:** the chromatin fibre within one nucleus. This row is a schematic: the same simulated fibre path is drawn at every stage and only its compaction into contiguous domains is varied, so the panels differ in tightening and in nothing else. It is illustrative and is not a measured polymer trace. **Bottom:** what has been measured. A/B compartments are barely detectable at the 2-cell stage and the parental genomes remain spatially separate (Du et al., 2017; Chen et al., 2019); weak TADs are detectable by the 4-cell stage (Hou et al., 2025); domain strength rises through cleavage as cohesin occupancy increases (Ke et al., 2017; Yu et al., 2025); and compartment segregation is still weak before implantation (Xiang et al., 2020). The morula column is interpolated between measured stages. TADs and compartments therefore consolidate on different schedules, and neither finishes before the epiblast forms.
 
 ## Table 1
 
@@ -111,19 +113,27 @@ Barbieri, E., and Chambers, I. (2026). OTX2 controls chromatin accessibility to 
 
 Carbognin, E., Carlini, V., Panariello, F., Chieregato, M., Guerzoni, E., Benvegnù, D., Perrera, V., Malucelli, C., Cesana, M., Grimaldi, A., Mutarelli, M., Carissimo, A., Tannenbaum, E., Kugler, H., Hackett, J. A., Cacchiarelli, D., and Martello, G. (2023). Esrrb guides naive pluripotent cells through the formative transcriptional program. *Nature Cell Biology* 25, 643–657. doi: 10.1038/s41556-023-01131-x
 
+Chen, X., Ke, Y., Wu, K., Zhao, H., Sun, Y., Gao, L., Liu, Z., Zhang, J., Tao, W., Hou, Z., Liu, H., Liu, J., and Chen, Z. (2019). Key role for CTCF in establishing chromatin structure in human embryos. *Nature* 576, 306–310. doi: 10.1038/s41586-019-1812-0
+
 Chen, Z., Snetkova, V., Bower, G., Jacinto, S., Clock, B., Dizehchi, A., Barozzi, I., Mannion, B. J., Alcaina-Caro, A., Lopez-Rios, J., Dickel, D. E., Visel, A., Pennacchio, L. A., and Kvon, E. Z. (2024). Increased enhancer–promoter interactions during developmental enhancer activation in mammals. *Nature Genetics* 56, 675–685. doi: 10.1038/s41588-024-01681-2
 
 Cheng, L., De, C., Li, J., Korff, R., and Pertsinidis, A. (2026). Mechanisms of transcription control by distal enhancers from single-gene nanoscopy. *Cell* 189, 8059–8076.e19. doi: 10.1016/j.cell.2026.09.028
 
 Dekker, J., Alber, F., Aufmkolk, S., Beliveau, B. J., Bruneau, B. G., Belmont, A. S., Bintu, L., Boettiger, A., Calandrelli, R., Disteche, C. M., Gilbert, D. M., Gregor, T., Hansen, A. S., Huang, B., Huangfu, D., Kalhor, R., Leslie, C. S., Li, W., Li, Y., Ma, J., Noble, W. S., Park, P. J., Phillips-Cremins, J. E., Pollard, K. S., Rafelski, S. M., Ren, B., Ruan, Y., Shav-Tal, Y., Shen, Y., Shendure, J., Shu, X., Strambio-De-Castillia, C., Vertii, A., Zhang, H., and Zhong, S. (2023). Spatial and temporal organization of the genome: current state and future aims of the 4D Nucleome Project. *Molecular Cell* 83, 2624–2640. doi: 10.1016/j.molcel.2023.06.018
 
+Du, Z., Zheng, H., Huang, B., Ma, R., Wu, J., Zhang, X., He, J., Xiang, Y., Wang, Q., Li, Y., Ma, J., Zhang, X., Zhang, K., Wang, Y., Zhang, M., Gao, J., Dixon, J., Wang, X., Zeng, J., and Xie, W. (2017). Allelic reprogramming of 3D chromatin architecture during early mammalian development. *Nature* 547, 232–235. doi: 10.1038/nature23263
+
 Gabriele, M., Brandão, H. B., Grosse-Holz, S., Jha, A., Dailey, G. M., Cattoglio, C., Hsieh, T. S., Mirny, L., Zechner, C., and Hansen, A. S. (2022). Dynamics of CTCF- and cohesin-mediated chromatin looping revealed by live-cell imaging. *Science* 376, 496–501. doi: 10.1126/science.abn6583
 
 Goel, V. Y., Huseyin, M. K., and Hansen, A. S. (2023). Region Capture Micro-C reveals coalescence of enhancers and promoters into nested microcompartments. *Nature Genetics* 55, 1048–1056. doi: 10.1038/s41588-023-01391-1
 
+Hou, C., Tian, G., Hu, S., Chen, B., Li, X., Xu, B., Cao, Y., Le, W., Hu, R., Chen, H., Zhang, Y., Fang, Q., Zhang, M., Wang, Z., Zhang, Z., Zhang, J., Wei, Z., Yao, G., Wang, Y., Yin, P., Guo, Y., Tong, G., Teng, X., Sun, Y., Cao, Y., and Wu, J. (2025). RNA polymerase I is essential for driving the formation of 3D genome in early embryonic development in mouse, but not in human. *Genome Medicine* 17, 57. doi: 10.1186/s13073-025-01476-y
+
 Hsieh, T. S., Cattoglio, C., Slobodyanyuk, E., Hansen, A. S., Darzacq, X., and Tjian, R. (2022). Enhancer-promoter interactions and transcription are largely maintained upon acute loss of CTCF, cohesin, WAPL or YY1. *Nature Genetics* 54, 1919–1932. doi: 10.1038/s41588-022-01223-8
 
 Jerković, I., Di Stefano, M., Reboul, H., Szalay, M. F., Normanno, D., Paldi, F., Papadopoulos, G. L., Szabo, Q., Bantignies, F., and Cavalli, G. (2026). A scaffolding element rewires local 3D chromatin architecture during differentiation. *Nature Communications* 17, 10820. doi: 10.1038/s41467-026-77603-z
+
+Ke, Y., Xu, Y., Chen, X., Feng, S., Liu, Z., Sun, Y., Yao, X., Li, F., Zhu, W., Gao, L., Chen, H., Du, Z., Xie, W., Xu, X., Huang, X., and Liu, J. (2017). 3D Chromatin Structures of Mature Gametes and Structural Reprogramming during Mammalian Embryogenesis. *Cell* 170, 367–381.e20. doi: 10.1016/j.cell.2017.06.029
 
 Kohwi, M., Lupton, J. R., Lai, S., Miller, M. R., and Doe, C. Q. (2013). Developmentally-regulated subnuclear genome reorganization restricts neural progenitor competence in Drosophila. *Cell* 152, 97–108. doi: 10.1016/j.cell.2012.11.049
 
@@ -152,5 +162,7 @@ Wang, A., Yue, F., Li, Y., Xie, R., Harper, T., Patel, N. A., Muth, K., Palmer, 
 Wang, X., Xiang, Y., Yu, Y., Wang, R., Zhang, Y., Xu, Q., Sun, H., Zhao, Z., Jiang, X., Wang, X., Lu, X., Qin, D., Quan, Y., Zhang, J., Shyh-Chang, N., Wang, H., Jing, N., Xie, W., and Li, L. (2021). Formative pluripotent stem cells show features of epiblast cells poised for gastrulation. *Cell Research* 31, 526–541. doi: 10.1038/s41422-021-00477-x
 
 Xiang, Y., Zhang, Y., Xu, Q., Zhou, C., Liu, B., Du, Z., Zhang, K., Zhang, B., Wang, X., Gayen, S., Liu, L., Wang, Y., Li, Y., Wang, Q., Kalantry, S., Li, L., and Xie, W. (2020). Epigenomic analysis of gastrulation identifies a unique chromatin state for primed pluripotency. *Nature Genetics* 52, 95–105. doi: 10.1038/s41588-019-0545-1
+
+Yu, G., Xu, K., Xia, W., Zhang, K., Xu, Q., Li, L., Lin, Z., Liu, L., Liu, B., Du, Z., Chen, X., Fan, Q., Lai, F., Wang, W., Wang, L., Kong, F., Wang, C., Dai, H., Wang, H., and Xie, W. (2025). Establishment of chromatin architecture interplays with embryo hypertranscription. *Nature* 646, 208–217. doi: 10.1038/s41586-025-09400-5
 
 Zhang, Y., Li, T., Preissl, S., Amaral, M. L., Grinstein, J., Farah, E. N., Destici, E., Qiu, Y., Hu, R., Lee, A. Y., Chee, S., Ma, K., Ye, Z., Zhu, Q., Huang, H., Fang, R., Yu, L., Belmonte, J. C. I., Wu, J., Evans, S. M., Chi, N. C., and Ren, B. (2019). Transcriptionally active HERV-H retrotransposons demarcate topologically associating domains in human pluripotent stem cells. *Nature Genetics* 51, 1380–1388. doi: 10.1038/s41588-019-0479-7
