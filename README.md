@@ -4,7 +4,9 @@ How does a promoter switch enhancers as a cell changes state? This perspective e
 
 ## Drafts and reading guides
 
-**Current manuscript:** [3D genome organization during pluripotency transitions](reports/3D%20genome%20and%20pluripotency%20-%20Draft.docx) — the introduction and the first four sections as one document, 104 footnotes over 43 references, with the editorial notes collected at the end, [BibTeX](reports/3D%20genome%20and%20pluripotency%20-%20Draft.bib). The five rows below are the parts it was assembled from.
+**For submission:** [Chromosome folding and developmental competence: what the measurements can resolve](reports/Frontiers%20Perspective.docx) — a Perspective written to the Frontiers specification: 2,529 words of body text against a 3,000-word limit, one table against a limit of two, a 249-word abstract, numbered sections, author–year citations and 25 references, with the required Author Contributions, Funding and Conflict of Interest statements. [Markdown source](reports/Frontiers%20Perspective.md).
+
+**Long draft (the source it was condensed from):** [3D genome organization during pluripotency transitions](reports/3D%20genome%20and%20pluripotency%20-%20Draft.docx) — the introduction and four sections as one document, 11,970 words, 104 footnotes over 43 references, with the editorial notes collected at the end, [BibTeX](reports/3D%20genome%20and%20pluripotency%20-%20Draft.bib). This is too long for any Frontiers article type except a Review (12,000 words). The rows below are the parts it was assembled from.
 
 | Topic | Draft | References |
 | --- | --- | --- |
