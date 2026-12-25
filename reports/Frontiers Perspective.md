@@ -1,6 +1,6 @@
 # Chromosome folding and developmental competence: what the measurements can resolve
 
-*Perspective prepared for Frontiers in Cell and Developmental Biology. Body text 2,529 words (limit 3,000); 1 table, 0 figures (limit 2); abstract 249 words (limit 250). Citations follow Frontiers author–year style; the full draft from which this is condensed, with Chicago footnote citations, is reports/3D genome and pluripotency - Draft.docx.*
+**Word count (main body): 2,544. Figures: 1. Tables: 1.**
 
 **Keywords:** developmental competence, pluripotency, enhancer–promoter communication, chromosome conformation, loop extrusion, live-cell imaging, formative pluripotency, 4D nucleome
 
@@ -46,7 +46,7 @@ The consequence is visible in a disagreement about a single locus (Table 1). Ale
 
 Li et al. (2020) measured the same locus in the same cell type with a catalytically dead Cas9 probe spanning under a kilobase, at roughly 20 nm precision, measuring to the MS2-tagged transcription site itself, and found the control region frequently within 180 nm of it. Cheng et al. (2026), using arrays knocked in 2.7 to 5 kb from Micro-C-predicted contact points at 28 nm precision and sub-second sampling, found that enhancer and promoter approach to a median of 100 nm or less before a burst begins, remain close while RNA is produced, and separate as it ends, with a delay matching polymerase elongation time.
 
-Read as a series rather than a controversy, what changes is the measurement. The productive separation reported by the last study sits inside the lowest distance bin of the first, which runs from zero to 150 nm; the approach completes in under a minute, so 20-second frames sample it once or not at all. A second failure mode compounds the first. In fixed cells, *Nanog* transcription fell 8.5-fold across the naive-to-primed transition with no significant change in median promoter–enhancer distance for any of its four enhancers, yet alleles bearing a nascent transcript sat about 50 nm closer than those without (Stumberger et al., 2025). The association was present throughout; averaging over alleles removed it.
+Read as a series rather than a controversy, what changes is the measurement (Figure 1). The productive separation reported by the last study sits inside the lowest distance bin of the first, which runs from zero to 150 nm, so a difference confined to it cannot appear as a difference between bins; and the approach completes in under a minute, which a 20-second frame interval samples about four times. A second failure mode compounds the first. In fixed cells, *Nanog* transcription fell 8.5-fold across the naive-to-primed transition with no significant change in median promoter–enhancer distance for any of its four enhancers, yet alleles bearing a nascent transcript sat about 50 nm closer than those without (Stumberger et al., 2025). The association was present throughout; averaging over alleles removed it.
 
 ## 5 Proximity that is made rather than found
 
@@ -71,6 +71,12 @@ How far the third term extends is open. The ordering of effect sizes across *Klf
 One experiment would test this. The methods are demonstrated: a probe within a kilobase of the element, tens of nanometres of precision, sub-second sampling, simultaneous transcription readout, and a degron or deletion to perturb delivery. Applied to a gene that switches enhancers across the pluripotency transition, they would answer the question directly. *Myc* is the obvious candidate, because its naive and formative enhancers have been dissected in vivo, they sit in a neighbourhood whose architecture does not change, and they are told apart by the factors they bind. If the existing contact is sufficient, the formative enhancer should approach the promoter no differently once its factors are present. If delivery is rate-limiting, the approach kinetics should change with the state while the contact map does not — which is precisely the pattern that population measurements are constructed not to see.
 
 Until that is done, the defensible claim remains narrower than the field's vocabulary. Three-dimensional organisation gates competence at specific loci, most clearly through radial position (Kohwi et al., 2013; Lucas et al., 2021), and it governs the amplitude, fidelity and rate with which a primed enhancer is converted into an active gene. No study has shown that folding carries competence information beyond what transcription factors and chromatin modifications already specify.
+
+## Figure 1
+
+![](reports/Figure1.png){width=6in}
+
+**FIGURE 1 |** Why population and low-frame-rate measurements could not detect the productive encounter. **(A)** Time spent bursting at *Sox2* across enhancer–promoter distance bins in live mouse embryonic stem cells. The value fell between 2 and 3% in all five bins with no trend, and four further tests were also negative (Alexander et al., 2019); the mean separation was 339 nm. The shaded zone marks the separation at which transcription actually initiates, ≤100 nm (Cheng et al., 2026). It lies wholly inside the first bin, so a difference confined to it cannot appear as a difference between bins. **(B)** The approach to that separation is abrupt and completes in a median of under one minute (Cheng et al., 2026). A 20-second frame interval samples such an approach about four times; sub-second sampling resolves it. Bin boundaries and frame intervals are as reported by the authors; the 2–3% band in (A) is drawn as the range they report, not as five separately reported values.
 
 ## Table 1
 
