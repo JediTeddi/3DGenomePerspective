@@ -1,5 +1,9 @@
 # Developmental competence — paper summary chunks
 
+These support the section now titled **Predicting activation from spatial organization**, which asks
+whether the spatial organization of a silent gene predicts *when*, *where* and *how reliably* it is
+activated. The folder keeps its original name; the evidence is the same, sorted by readout.
+
 One file per paper. Each records the system, the measurements with numbers, which figures carry the
 claim, what the study cannot show, and why it matters for the perspective. Written from **full text
 plus figures**, never from abstracts.
