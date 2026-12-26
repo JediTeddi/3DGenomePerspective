@@ -1,6 +1,6 @@
 # What the models can and cannot say about the epiblast
 
-*Draft section for* 3D genome organization during pluripotency transitions. *This is the editable source; the formatted version, with the same text set in the Introduction's styles and its citations as footnotes, is* reports/What the models can and cannot say about the epiblast.docx. *Citation keys in square brackets resolve against* reports/3D genome and pluripotency - Draft.bib. *This section adds three entries to that bibliography:* Carbognin et al. 2023, Barbieri and Chambers 2026 *and* Pastor et al. 2018. *Editorial notes for revision are collected at the end and are not part of the prose.*
+*Draft section for* 3D genome organization during pluripotency transitions. *This is the editable source; the formatted version, with the same text set in the Introduction's styles and its citations as footnotes, is* claude/sections/What the models can and cannot say about the epiblast.docx. *Citation keys in square brackets resolve against* claude/3D genome and pluripotency - Draft.bib. *This section adds three entries to that bibliography:* Carbognin et al. 2023, Barbieri and Chambers 2026 *and* Pastor et al. 2018. *Editorial notes for revision are collected at the end and are not part of the prose.*
 
 ## The question the previous sections leave open
 

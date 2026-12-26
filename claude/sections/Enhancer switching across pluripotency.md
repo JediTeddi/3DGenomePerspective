@@ -1,6 +1,6 @@
 # When existing contacts suffice and when new ones are required
 
-*Draft section for* 3D genome organization during pluripotency transitions. *This is the editable source; the formatted version, with the same text set in the Introduction's styles and its citations as Chicago footnotes, is* reports/Enhancer switching across pluripotency.docx. *Citation keys in square brackets resolve against* reports/3D genome and pluripotency - Draft.bib*, which already holds every reference cited here; this section adds no new bibliography entries. Editorial notes for revision are collected at the end and are not part of the prose.*
+*Draft section for* 3D genome organization during pluripotency transitions. *This is the editable source; the formatted version, with the same text set in the Introduction's styles and its citations as Chicago footnotes, is* claude/sections/Enhancer switching across pluripotency.docx. *Citation keys in square brackets resolve against* claude/3D genome and pluripotency - Draft.bib*, which already holds every reference cited here; this section adds no new bibliography entries. Editorial notes for revision are collected at the end and are not part of the prose.*
 
 ## The question in a form that can be answered
 

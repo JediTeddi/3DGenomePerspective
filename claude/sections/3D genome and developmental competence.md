@@ -1,6 +1,6 @@
 # Does chromosome folding encode developmental competence?
 
-*Draft section for* 3D genome organization during pluripotency transitions. *This is the editable source; the formatted version, with the same text set in the Introduction's styles and its citations as Chicago footnotes, is* reports/3D genome and developmental competence.docx. *Citation keys in square brackets resolve against* reports/3D genome and developmental competence.bib *and the two existing bibliographies; four papers cited here already carry keys in those files (Dekker2026, Lando2024, Hsieh2022, Gabriele2022). Editorial notes for revision are collected at the end and are not part of the prose.*
+*Draft section for* 3D genome organization during pluripotency transitions. *This is the editable source; the formatted version, with the same text set in the Introduction's styles and its citations as Chicago footnotes, is* claude/sections/3D genome and developmental competence.docx. *Citation keys in square brackets resolve against* claude/sections/3D genome and developmental competence.bib *and the two existing bibliographies; four papers cited here already carry keys in those files (Dekker2026, Lando2024, Hsieh2022, Gabriele2022). Editorial notes for revision are collected at the end and are not part of the prose.*
 
 ## Competence is a measured capacity, not a structural feature
 

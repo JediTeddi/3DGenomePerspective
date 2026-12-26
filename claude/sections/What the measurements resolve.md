@@ -1,6 +1,6 @@
 # What the measurements resolve
 
-*Draft section for* 3D genome organization during pluripotency transitions. *This is the editable source; the formatted version, with the same text set in the Introduction's styles and its citations as footnotes, is* reports/What the measurements resolve.docx. *Citation keys in square brackets resolve against* reports/3D genome and pluripotency - Draft.bib. *This section adds three entries to that bibliography:* Alexander et al. 2019, Li et al. 2020 *and* Cheng et al. 2026. *Editorial notes for revision are collected at the end and are not part of the prose. This section revises a claim made earlier in the manuscript; the revision is set out in its closing subsections and flagged in the notes.*
+*Draft section for* 3D genome organization during pluripotency transitions. *This is the editable source; the formatted version, with the same text set in the Introduction's styles and its citations as footnotes, is* claude/sections/What the measurements resolve.docx. *Citation keys in square brackets resolve against* claude/3D genome and pluripotency - Draft.bib. *This section adds three entries to that bibliography:* Alexander et al. 2019, Li et al. 2020 *and* Cheng et al. 2026. *Editorial notes for revision are collected at the end and are not part of the prose. This section revises a claim made earlier in the manuscript; the revision is set out in its closing subsections and flagged in the notes.*
 
 ## Every preceding section ends at the same obstacle
 

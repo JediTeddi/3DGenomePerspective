@@ -76,7 +76,7 @@ Until that is done, the defensible claim remains narrower than the field's vocab
 
 ## Figure 1
 
-![](reports/Figure1.png){width=6in}
+![](claude/Figure1.png){width=6in}
 
 **FIGURE 1 |** Chromosome folding is built during the cleavage divisions, so by the time competence is at issue the architecture already exists. **Top:** preimplantation stages, with the inner cell mass shaded in the blastocyst. **Middle:** the chromatin fibre within one nucleus. This row is a schematic: the same simulated fibre path is drawn at every stage and only its compaction into contiguous domains is varied, so the panels differ in tightening and in nothing else. It is illustrative and is not a measured polymer trace. **Bottom:** what has been measured. A/B compartments are barely detectable at the 2-cell stage and the parental genomes remain spatially separate (Du et al., 2017; Chen et al., 2019); weak TADs are detectable by the 4-cell stage (Hou et al., 2025); domain strength rises through cleavage as cohesin occupancy increases (Ke et al., 2017; Yu et al., 2025); and compartment segregation is still weak before implantation (Xiang et al., 2020). The morula column is interpolated between measured stages. TADs and compartments therefore consolidate on different schedules, and neither finishes before the epiblast forms.
 
