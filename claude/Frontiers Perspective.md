@@ -1,6 +1,6 @@
 # Engineering cell state through chromosome folding: where proximity is the limiting step
 
-**Word count (main body): 2,608. Figures: 1. Tables: 1.**
+**Word count (main body): 2,606. Figures: 1. Tables: 1.**
 
 **Keywords:** genome engineering, chromosome conformation, enhancer–promoter communication, forced chromatin looping, cohesin, cell-state control, loop extrusion, synthetic biology
 
@@ -70,7 +70,7 @@ What this conceals is a rate. If enhancer and promoter found each other by diffu
 
 This has a direct consequence for device design that has not been tested. If the native mechanism is repeated transient delivery rather than a maintained bridge, then a permanent tether is not a faithful imitation of it. Even a strong loop occupies the fully looped state only a few per cent of the time, so a construct that holds two elements together continuously places the locus in a regime it never normally visits. Whether that is an advantage, a liability or immaterial is unknown; reversible, fast actuators such as light-induced looping are the instruments that could decide it, and the comparison — the same two anchors joined permanently and intermittently — has not been run.
 
-For engineering more broadly, the consequence is that an intervention can succeed or fail through a variable the standard readouts cannot see. Population contact frequency and bulk nascent transcription are both blind to a change in how often bursts initiate at a constant mean. The same blindness explains an apparent controversy at one locus (Table 1): the productive separation of 100 nm or less reported with sub-second sampling lies inside the lowest distance bin of an earlier study that found no relationship, and the approach completes in under a minute, which a 20-second frame interval samples about four times (Alexander et al., 2019; Li et al., 2020; Cheng et al., 2026). In fixed cells, alleles bearing a nascent transcript sat about 50 nm closer than those without, yet median distances did not change across a cell-state transition in which transcription fell 8.5-fold; averaging over alleles removed the association entirely (Stumberger et al., 2025).
+For engineering more broadly, the consequence is that an intervention can succeed or fail through a variable the standard readouts cannot see. Population contact frequency and bulk nascent transcription are both blind to a change in how often bursts initiate at a constant mean. The same blindness explains an apparent controversy at one locus: the productive separation of 100 nm or less reported with sub-second sampling lies inside the lowest distance bin of an earlier study that found no relationship, and the approach completes in under a minute, which a 20-second frame interval samples about four times (Alexander et al., 2019; Li et al., 2020; Cheng et al., 2026). In fixed cells, alleles bearing a nascent transcript sat about 50 nm closer than those without, yet median distances did not change across a cell-state transition in which transcription fell 8.5-fold; averaging over alleles removed the association entirely (Stumberger et al., 2025).
 
 ## 8 Discussion
 
