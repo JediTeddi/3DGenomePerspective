@@ -1,6 +1,6 @@
 # Chromosome folding and developmental competence: what the measurements can resolve
 
-**Word count (main body): 2,638. Figures: 1. Tables: 1.**
+**Word count (main body): 2,788. Figures: 1. Tables: 1.**
 
 **Keywords:** developmental competence, pluripotency, enhancer–promoter communication, chromosome conformation, loop extrusion, live-cell imaging, formative pluripotency, 4D nucleome
 
@@ -15,6 +15,8 @@ Over roughly two days after implantation, the mammalian epiblast acquires the ca
 That refolding does not begin there. Chromosome architecture is assembled through the cleavage divisions that precede it (Figure 1). A/B compartments are barely detectable at the 2-cell stage, weak domains appear by the 4-cell stage, and domain strength rises through the 8-cell stage as cohesin occupancy increases, while compartment segregation remains weak into the blastocyst (Ke et al., 2017; Chen et al., 2019; Hou et al., 2025; Yu et al., 2025). By the time competence is at issue in the epiblast, the question is not whether the genome is folded but what the existing architecture does.
 
 Competence is not a structural property. It is a measured capacity, established by applying a signal and counting the cells that respond, and it is distinct from commitment, in that a competent cell has not chosen a fate but has acquired the ability to choose one. Wang et al. (2015) provide the clearest direct measurement. Human embryonic stem cells were taken to definitive endoderm and then to a gut tube stage, and signals for pancreas, lung and liver were applied at each step; gut tube cells responded and endoderm cells one step earlier did not. The molecular correlate was H3K4me1, which marks enhancers that are available but not yet active: 55% of the enhancers later active in liver carried the mark at the competent stage, before any of them drove transcription, and FOXA factors already occupied 34.8% of pancreas enhancers. No conformation data were collected. The account is complete without them, and any claim that folding encodes competence has to improve on it.
+
+The strongest genome-wide case for the other reading comes from reprogramming. Stadhouders et al. (2018) converted mouse pre-B cells to pluripotent cells synchronously enough to resolve seven stages, and found that changes in compartment association, domain connectivity and insulation strength more often preceded transcriptional changes than followed them: of twenty compartment-switching clusters, nine changed before expression and one after, and of sixteen connectivity clusters, seven preceded and none lagged. The ordering is specific rather than incidental. Although the reprogramming factors are present throughout, *Oct4*, already in the A compartment, is activated with no detectable topological change; *Nanog* follows the weakening of a border separating it from its superenhancer; *Sox2* follows the formation of a new border that insulates the gene with its enhancer. Stages were sampled two days apart, however, so any ordering faster than that is recorded as simultaneous, and the authors name perturbation as the experiment still missing.
 
 The 4D Nucleome project, which has supplied most of the relevant instruments, has been candid on this point. Its progress paper states that causal links between chromosome conformation and transcription "are still strongly disputed" and that unequivocal models are lacking (Dekker et al., 2023). The word competence appears nowhere in it.
 
@@ -154,6 +156,8 @@ Ni, Z., Ma, X., Do, S. C., Cheng, L., Glenn, R. A., Vierbuchen, T., and Pertsini
 Pollex, T., Rabinowitz, A., Gambetta, M. C., Marco-Ferreres, R., Viales, R. R., Jankowski, A., Schaub, C., and Furlong, E. E. M. (2024). Enhancer–promoter interactions become more instructive in the transition from cell-fate specification to tissue differentiation. *Nature Genetics* 56, 686–696. doi: 10.1038/s41588-024-01678-x
 
 Pulecio, J., Tayyebi, Z., Liu, D., Wong, W., Luo, R., Damodaran, J. R., Kaplan, S. J., Hu, N., Cho, H. S., Yan, J., Murphy, D., Rickert, R. W., Shukla, A., Zhong, A., Torre, D., Li, Q., González, F., Yang, D., Li, W., Zhou, T., Apostolou, E., Leslie, C. S., and Huangfu, D. (2026). Functional chromatin signatures premark future lineage-specific enhancers. *Cell Genomics* 6, 101189. doi: 10.1016/j.xgen.2026.101189
+
+Stadhouders, R., Vidal, E., Serra, F., Di Stefano, B., Le Dily, F., Quilez, J., Gomez, A., Collombet, S., Berenguer, C., Cuartero, Y., Hecht, J., Filion, G. J., Beato, M., Marti-Renom, M. A., and Graf, T. (2018). Transcription factors orchestrate dynamic interplay between genome topology and gene regulation during cell reprogramming. *Nature Genetics* 50, 238–249. doi: 10.1038/s41588-017-0030-7
 
 Stumberger, G., Hörl, D., Tsouraki, D., Steinek, C., Oudelaar, A. M., Leonhardt, H., and Harz, H. (2025). Nanoscale dynamics of enhancer-promoter interactions during exit from pluripotency. *Nucleic Acids Research* 53, gkaf1255. doi: 10.1093/nar/gkaf1255
 

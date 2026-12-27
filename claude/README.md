@@ -4,7 +4,7 @@ Everything in this folder was drafted by Claude in a Claude Code session. The ma
 
 ## For submission
 
-**[Chromosome folding and developmental competence: what the measurements can resolve](Frontiers%20Perspective.docx)** — a Perspective written to the Frontiers specification: 2,638 words of body text against a 3,000-word limit, one figure and one table against a limit of two, a 249-word abstract, numbered sections, author–year citations and 30 references, with the Author Contributions, Funding and Conflict of Interest statements Frontiers requires. The first page carries the word and display-item counts. [Markdown source](Frontiers%20Perspective.md).
+**[Chromosome folding and developmental competence: what the measurements can resolve](Frontiers%20Perspective.docx)** — a Perspective written to the Frontiers specification: 2,788 words of body text against a 3,000-word limit, one figure and one table against a limit of two, a 249-word abstract, numbered sections, author–year citations and 31 references, with the Author Contributions, Funding and Conflict of Interest statements Frontiers requires. The first page carries the word and display-item counts. [Markdown source](Frontiers%20Perspective.md).
 
 Author Contributions and Funding are placeholders for the authors to complete.
 
