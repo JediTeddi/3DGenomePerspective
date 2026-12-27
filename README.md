@@ -4,7 +4,7 @@ How does a promoter switch enhancers as a cell changes state? This perspective e
 
 ## Claude's outputs
 
-Everything drafted in the Claude Code sessions is in **[`claude/`](claude)**, with its own index. The headline is a Perspective written to the Frontiers specification, [Chromosome folding and developmental competence: what the measurements can resolve](claude/Frontiers%20Perspective.docx) — 2,788 words of body text, one figure, one table, 31 references — condensed from a [11,970-word draft](claude/3D%20genome%20and%20pluripotency%20-%20Draft.docx) that is also kept there, along with its four section drafts and the research notes behind them.
+Everything drafted in the Claude Code sessions is in **[`claude/`](claude)**, with its own index. The headline is a Perspective written to the Frontiers specification, [Engineering cell state through chromosome folding: where proximity is the limiting step](claude/Frontiers%20Perspective.docx) — 2,608 words of body text, one figure, one table, 26 references. It argues that the effect of a 3D-genome intervention is set by the target rather than by the tool, and says what to measure at a locus before building. An earlier version of the paper, on developmental competence, is kept alongside it with its four section drafts and the research notes behind them.
 
 ## Source material
 

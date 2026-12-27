@@ -4,14 +4,21 @@ Everything in this folder was drafted by Claude in a Claude Code session. The ma
 
 ## For submission
 
-**[Chromosome folding and developmental competence: what the measurements can resolve](Frontiers%20Perspective.docx)** — a Perspective written to the Frontiers specification: 2,788 words of body text against a 3,000-word limit, one figure and one table against a limit of two, a 249-word abstract, numbered sections, author–year citations and 31 references, with the Author Contributions, Funding and Conflict of Interest statements Frontiers requires. The first page carries the word and display-item counts. [Markdown source](Frontiers%20Perspective.md).
+**[Engineering cell state through chromosome folding: where proximity is the limiting step](Frontiers%20Perspective.docx)** — a Perspective written to the Frontiers specification: 2,608 words of body text against a 3,000-word limit, one figure and one table against a limit of two, a 248-word abstract, numbered sections, author–year citations and 26 references, with the Author Contributions, Funding and Conflict of Interest statements Frontiers requires. The first page carries the word and display-item counts. [Markdown source](Frontiers%20Perspective.md).
+
+The argument: four classes of actuator on the 3D genome now exist, and their transcriptional effects differ by more than two orders of magnitude in a way that tracks the target rather than the tool. Forced proximity works where access to a limiting enhancer is rate-limiting — which is why the globin locus supplied the field's one therapeutic-scale result — and does little elsewhere. Repression by sequestration carries no such precondition. The paper sets out what to measure at a candidate locus before building, and proposes the prospective test that would falsify it.
 
 Author Contributions and Funding are placeholders for the authors to complete.
 
 | File | What it is |
 | --- | --- |
-| [Figure 1](Figure1.png) | Chromatin tightening from the 2-cell stage to the blastocyst, with what has been measured at each stage. Used in the manuscript. |
-| [Alternate figure](Figure1-measurement-resolution.png) | Why population and low-frame-rate measurements could not detect the productive enhancer–promoter encounter. Not used: Frontiers allows only two display items, and Table 1 holds the other slot. |
+| [Figure 1](Figure1.png) | The effect-size paradox: every loop domain removed against one loop forced, and the architecture proposed to distinguish them. Used in the manuscript. |
+| [Alternate — cleavage stages](Figure1-cleavage-stages.png) | Chromatin tightening from the 2-cell stage to the blastocyst, with what has been measured at each stage. Drawn for the earlier developmental-competence version. |
+| [Alternate — measurement resolution](Figure1-measurement-resolution.png) | Why population and low-frame-rate measurements could not detect the productive enhancer–promoter encounter. |
+
+## The earlier line of work
+
+Before the Perspective was reframed around engineering, it argued about developmental competence. That draft and its sections are kept here in full; they are the source of the measurement and perturbation material the current paper reuses, but they are no longer the manuscript.
 
 ## The long draft it was condensed from
 
